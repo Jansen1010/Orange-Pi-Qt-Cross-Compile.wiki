@@ -168,7 +168,7 @@ mkdir embedded/tools
 # toolchain directory
 tar xf ~/Downloads/cross-gcc-10.2.0-pi_64.tar.gz -C ~/embedded/tools/
 # extract toolchange
-tar xf ~/Downloads/qt-everywhere-src-5.12.12.tar.gz -C ~/embedded/qt5.12.12OPiZ2W64GUI/
+tar xf ~/Downloads/qt-everywhere-src-5.12.12.tar.xz -C ~/embedded/qt5.12.12OPiZ2W64GUI/
 # extract Qt 5 source
 ```
 ### Hack Qt source files
