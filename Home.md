@@ -248,6 +248,7 @@ Under '#define QENDIAN_H' Add two lines:
 #include <stdexcept>
 #include <limits>
 ```
+ctrl-x save and exit<br>
 
 ```
 nano qt-everywhere-src-5.12.12/qtbase/src/corelib/tools/qbytearraymatcher.h
@@ -257,6 +258,7 @@ Under '#define QBYTEARRAYMATCHER_H' Add two lines:
 #include <stdexcept>
 #include <limits>
 ```
+ctrl-x save and exit<br>
 
 ```
 nano qt-everywhere-src-5.12.12/qtbase/src/tools/moc/generator.cpp
@@ -266,6 +268,7 @@ Under '#include "generator.h"' Add two lines:
 #include <stdexcept>
 #include <limits>
 ```
+ctrl-x save and exit<br>
 
 ```
 nano qt-everywhere-src-5.12.12/qtdeclarative/include/QtQml/5.12.12/QtQml/private/qv4propertykey_p.h
@@ -275,6 +278,7 @@ Add two lines at top:
 #include <stdexcept>
 #include <limits>
 ```
+ctrl-x save and exit<br>
 
 Create sysroot directory and sync files from Orange Pi for cross compile
 ```
