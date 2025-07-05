@@ -153,7 +153,7 @@ sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt install libpython3.8
 ```
 
-Download Qt 5.15.17 source code from [Qt archive](https://download.qt.io/archive/qt/5.12/5.15.17/)
+Download Qt 5.15.17 source code from [Qt archive](https://download.qt.io/archive/qt/5.15/5.15.17/single/)
 Then extract Qt source code in destination directory
 ```
 cd ~
