@@ -317,7 +317,7 @@ rsync -avz sysroot/usr/local/qt5 root@192.168.1.83:/usr/local
 ```
 
 
-Cross compile debug need to config display at project enviroment<br>
+Cross compile debug need to config display at project environment<br>
 At Qt Creator click 'Projects'<br>
 At 'Run' Environment click 'Batch Edit'<br>
 Insert following line:
