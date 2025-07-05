@@ -48,7 +48,7 @@ Now you can login Orange Pi root without password.
 ssh root@192.168.1.83
 ```
 
-# To disable autologin in Orange Pi server image
+### To disable autologin in Orange Pi server image
 ```
 nano /lib/systemd/system/getty@.service.d/override.conf
 ```
@@ -274,8 +274,8 @@ cd ..
 rsync -avz sysroot/usr/local/qt5 root@192.168.1.83:/usr/local
 ```
 
-# "Could not set cursor on screen HDMI1: -6" problem can be solved like this:
-# At Orange Pi, create file by 'nano /root/kms.conf' with content below
+### "Could not set cursor on screen HDMI1: -6" problem can be solved like this:
+At Orange Pi, create file by 'nano /root/kms.conf' with content below
 ```
 {
   "device": "/dev/dri/card0",
@@ -290,12 +290,12 @@ rsync -avz sysroot/usr/local/qt5 root@192.168.1.83:/usr/local
 }
 ```
 
-# Add this line by 'nano /etc/rc.local' before 'exit'
+Add this line by 'nano /etc/rc.local' before 'exit'
 ```
 export QT_QPA_EGLFS_KMS_CONFIG=/root/kms.conf
 ```
 
-Cross compile debug need to config display at project enviroment<br>
+To solve cursor problem at cross compile debug, setup project environment<br>
 At Qt Creator click 'Projects'<br>
 At 'Run' Environment click 'Batch Edit'<br>
 Insert following line:
