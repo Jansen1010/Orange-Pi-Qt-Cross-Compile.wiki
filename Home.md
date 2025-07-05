@@ -37,7 +37,7 @@ passwd
 exit
 # exit ssh with Orange Pi
 ```
-For more convenience to access Orange Pi with passwordless login, copy host pc ssh key to Orange Pi:
+For more convenience to access Orange Pi with passwordless login, copy host pc ssh key to Orange Pi. This command run at Ubuntu PC:
 ```
 ssh-keygen -t rsa
 ssh-copy-id root@192.168.1.83
