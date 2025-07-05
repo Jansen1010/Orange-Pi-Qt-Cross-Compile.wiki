@@ -1,0 +1,1 @@
+# Orange Pi Zero 2W Qt EGLFS Cross Compile
