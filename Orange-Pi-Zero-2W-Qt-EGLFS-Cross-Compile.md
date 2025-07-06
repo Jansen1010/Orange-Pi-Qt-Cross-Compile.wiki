@@ -172,11 +172,11 @@ Create qmake for Orange Pi Allwinner H618 CPU<br>
 Make qmake directory
 ```
 cd ~/embedded/qt5.15.17OPiZ2W64EGLFS/
-mkdir qt-everywhere-src-5.15.17/qtbase/mkspecs/devices/linux-sunxi-aarch64-eglfs-g++
+mkdir qt-everywhere-opensource-src-5.15.17/qtbase/mkspecs/devices/linux-sunxi-aarch64-eglfs-g++
 ```
 Create qmake.conf file by nano
 ```
-nano qt-everywhere-src-5.15.17/qtbase/mkspecs/devices/linux-sunxi-aarch64-eglfs-g++/qmake.conf
+nano qt-everywhere-opensource-src-5.15.17/qtbase/mkspecs/devices/linux-sunxi-aarch64-eglfs-g++/qmake.conf
 ```
 add following line:
 ```
@@ -224,7 +224,7 @@ ctrl-x save and exit<br>
 
 Make qplatformdefs.h file
 ```
-nano qt-everywhere-src-5.15.17/qtbase/mkspecs/devices/linux-sunxi-aarch64-eglfs-g++/qplatformdefs.h
+nano qt-everywhere-opensource-src-5.15.17/qtbase/mkspecs/devices/linux-sunxi-aarch64-eglfs-g++/qplatformdefs.h
 ```
 add following line:
 ```
@@ -234,8 +234,8 @@ ctrl-x save and exit<br>
 
 Copy linux-arm-gnueabi-g++ to linux-arm-gnueabihf-g++
 ```
-cp -R qt-everywhere-src-5.15.17/qtbase/mkspecs/linux-arm-gnueabi-g++ qt-everywhere-src-5.15.17/qtbase/mkspecs/linux-arm-gnueabihf-g++
-sed -i -e 's/arm-linux-gnueabi-/arm-linux-gnueabihf-/g' qt-everywhere-src-5.15.17/qtbase/mkspecs/linux-arm-gnueabihf-g++/qmake.conf
+cp -R qt-everywhere-opensource-src-5.15.17/qtbase/mkspecs/linux-arm-gnueabi-g++ qt-everywhere-opensource-src-5.15.17/qtbase/mkspecs/linux-arm-gnueabihf-g++
+sed -i -e 's/arm-linux-gnueabi-/arm-linux-gnueabihf-/g' qt-everywhere-opensource-src-5.15.17/qtbase/mkspecs/linux-arm-gnueabihf-g++/qmake.conf
 ```
 
 Create sysroot directory and sync files from Orange Pi for cross compile
