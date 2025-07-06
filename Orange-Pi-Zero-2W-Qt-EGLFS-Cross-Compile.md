@@ -240,7 +240,6 @@ sed -i -e 's/arm-linux-gnueabi-/arm-linux-gnueabihf-/g' qt-everywhere-src-5.15.1
 
 Create sysroot directory and sync files from Orange Pi for cross compile
 ```
-cd ..
 mkdir sysroot sysroot/usr
 rsync -avz root@192.168.1.83:/lib sysroot
 rsync -avz root@192.168.1.83:/usr/include sysroot/usr
