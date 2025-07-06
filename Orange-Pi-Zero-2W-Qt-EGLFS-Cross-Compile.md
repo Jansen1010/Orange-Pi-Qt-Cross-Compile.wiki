@@ -258,7 +258,7 @@ Make qt5build for configuation and compile Qt
 mkdir qt5build
 cd qt5build
 
-../qt-everywhere-src-5.15.17/configure -release -opengl es2 -device linux-sunxi-aarch64-eglfs-g++ \
+../qt-everywhere-opensource-src-5.15.17/configure -release -opengl es2 -device linux-sunxi-aarch64-eglfs-g++ \
   -device-option CROSS_COMPILE=~/embedded/tools/cross-pi-gcc-10.2.0-64/bin/aarch64-linux-gnu- \
   -sysroot ~/embedded/qt5.15.17OPiZ2W64EGLFS/sysroot -opensource -confirm-license \
   -skip qtwayland -skip qtlocation -skip qtscript -skip qtwebengine -make libs \
