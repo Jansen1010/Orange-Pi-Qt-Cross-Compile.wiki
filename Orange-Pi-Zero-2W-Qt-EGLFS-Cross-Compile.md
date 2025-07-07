@@ -130,10 +130,6 @@ sudo chmod +x SSymlinker
 
 ln -s /usr/lib/aarch64-linux-gnu/*.so /usr/lib
 ```
-Everything done, then reboot
-```
-reboot
-```
 
 
 ## Steps/Settings for Host Ubuntu PC
