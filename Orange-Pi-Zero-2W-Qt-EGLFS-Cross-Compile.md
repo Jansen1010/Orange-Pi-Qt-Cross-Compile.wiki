@@ -137,7 +137,25 @@ reboot
 
 
 ## Steps/Settings for Host Ubuntu PC
-Before starting cross compile, we need to download following stuff:
+Prepare for Qt and build environment:
+```
+# GCC
+sudo apt install build-essential
+# generic font configuration library - runtime
+sudo apt install libfontconfig1
+
+# OpenGL libraries
+sudo apt install mesa-common-dev
+sudo apt install libglu1-mesa-dev
+
+# XCB xinerama extension
+sudo apt install libxcb-xinerama0
+
+# OpenGL EGL support
+sudo apt install -y mesa-utils libegl1-mesa libegl1-mesa-dev libgbm-dev libgbm1 \
+  libgl1-mesa-dev libgl1-mesa-dri libgl1-mesa-glx libglu1-mesa libglu1-mesa-dev \
+  zlib1g-dev libudev-dev libinput-dev libxcb-xinerama0-dev libxcb-xinerama0 libts-dev
+```
 
 Toolchain for cross compile, download page:<br>
 https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/
